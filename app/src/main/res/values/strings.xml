@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">JARVIS</string>
+    <string name="app_subtitle">IRON KITSUNE MARK I</string>
+    <string name="nav_core">Núcleo</string>
+    <string name="nav_voice">Voz</string>
+    <string name="nav_ble">BLE Lab</string>
+    <string name="nav_modules">Módulos</string>
+
+    <string name="state_idle">AGUARDANDO</string>
+    <string name="state_listening">OUVINDO</string>
+    <string name="state_thinking">PENSANDO</string>
+    <string name="state_speaking">RESPONDENDO</string>
+
+    <string name="action_start_conversation">Iniciar Conversa</string>
+    <string name="action_stop_speaking">Interromper Fala</string>
+    <string name="action_send">Enviar</string>
+    <string name="action_microphone">Falar no microfone</string>
+    <string name="action_clear_history">Limpar histórico</string>
+    <string name="action_replay_speech">Ouvir resposta</string>
+    <string name="action_copy_text">Copiar texto</string>
+    <string name="action_reactor_toggle">Alternar formato do reator</string>
+    <string name="action_cancel_listening">Parar escuta</string>
+
+    <string name="input_placeholder">Digite um comando para o JARVIS…</string>
+    <string name="empty_chat_title">Núcleo online e pronto</string>
+    <string name="empty_chat_subtitle">Toque em Iniciar Conversa, use o microfone ou digite sua mensagem em português.</string>
+    <string name="history_section_title">Histórico de Conversa</string>
+
+    <string name="volume_label">Volume</string>
+    <string name="pitch_label">Tom da voz</string>
+    <string name="rate_label">Velocidade</string>
+    <string name="auto_speak_label">Falar respostas automaticamente</string>
+    <string name="voice_test_button">Testar Voz</string>
+    <string name="voice_test_phrase">Sistemas do Iron Kitsune Mark Um operacionais. Como posso auxiliá-lo hoje?</string>
+    <string name="voice_show_all">Mostrar todas as vozes do aparelho</string>
+    <string name="voice_ptbr_only">Apenas Português (Brasil)</string>
+    <string name="voice_empty">Nenhuma voz encontrada para o filtro atual.</string>
+    <string name="voice_male_badge">Preferencial Grave</string>
+    <string name="voice_initializing">Inicializando síntese de voz Android…</string>
+
+    <string name="mic_permission_rationale">O acesso ao microfone é usado apenas quando você toca para falar com o JARVIS.</string>
+    <string name="mic_permission_denied">Permissão de microfone negada. Você pode digitar ou liberar a permissão nas configurações do Android.</string>
+    <string name="speech_not_available">Reconhecimento de voz não está disponível neste aparelho.</string>
+
+    <string name="confirm_clear_title">Limpar histórico local?</string>
+    <string name="confirm_clear_body">Todas as mensagens salvas neste dispositivo serão removidas permanentemente.</string>
+    <string name="confirm">Confirmar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="close">Fechar</string>
+    <string name="save">Salvar</string>
+    <string name="delete">Excluir</string>
+    <string name="add">Adicionar</string>
+    <string name="run_command">Executar</string>
+
+    <string name="modules_active_section">Módulos Ativos</string>
+    <string name="modules_future_section">Arquitetura Futura</string>
+    <string name="modules_security_section">Configuração Segura da IA</string>
+</resources>

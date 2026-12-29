@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS — IRON KITSUNE MARK I",
+  "description": "Assistente Android futurista com Gemini, reconhecimento de voz, síntese de fala em português brasileiro e arquitetura modular.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
